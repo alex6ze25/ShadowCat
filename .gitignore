@@ -1,0 +1,22 @@
+.env
+
+# Visual Studio
+.vs/
+
+# Build output
+bin/
+obj/
+
+# IIS Express
+*.vspscc
+*.vssscc
+
+# User settings
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Cache
+*.cache
